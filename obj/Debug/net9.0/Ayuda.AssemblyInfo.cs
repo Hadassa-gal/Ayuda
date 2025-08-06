@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ayuda")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8c435d84cee299859442f60432add422ccc33bd")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ayuda")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ayuda")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
